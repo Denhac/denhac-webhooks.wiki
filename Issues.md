@@ -1,22 +1,22 @@
 Sometimes there's an issue. We'd like to fix it. Here's the WIP page on that. Each issue has a code. Whenever a new code is needed, create a new class type in 
 
 # <a id="0001">0001</a>: Card with no matching membership
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus auctor scelerisque. Duis a libero in mauris semper ornare. Aliquam ac ex gravida libero pulvinar pretium sed id augue. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque sit amet velit et leo condimentum ullamcorper id pulvinar velit. Morbi nisi elit, mattis quis mi eu, pellentesque iaculis est. Maecenas in dui condimentum, euismod risus a, accumsan diam. Phasellus rutrum nunc dui, pellentesque laoreet eros tristique tempor. Ut eget est commodo, interdum turpis nec, sollicitudin ipsum. Aenean nibh est, feugiat quis dictum consequat, fringilla quis enim.
-
-Mauris vitae purus leo. Phasellus lacinia arcu at eros elementum, in tempor metus venenatis. Suspendisse ut tempus diam. Nulla vel velit et ante pellentesque commodo eget vel ante. Morbi tincidunt pretium diam et sagittis. Donec quis lectus eget nibh maximus vestibulum sit amet id odio. Fusce vitae sodales mauris, sit amet hendrerit risus. Nam consectetur, arcu vel aliquet fringilla, odio magna volutpat ex, et malesuada eros sem ut arcu. Sed tincidunt condimentum neque, vitae varius diam luctus eget. Curabitur at suscipit nisl, at rutrum nisi. In fringilla eget orci eu egestas. Etiam a nibh convallis, ullamcorper nunc at, bibendum odio. Maecenas pulvinar massa eget ligula imperdiet rhoncus.
-
-Sed sit amet fringilla velit, vitae facilisis elit. Aenean ac nulla consequat, tincidunt metus in, vulputate orci. Sed pretium tortor sed ipsum ultricies bibendum. Nam rutrum, erat ac maximus consequat, dui tellus auctor tortor, et scelerisque risus urna vitae felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus arcu ipsum, lobortis ac sagittis nec, efficitur a tellus. Morbi non elit massa. Cras lacinia suscipit est, et euismod eros. Maecenas tristique urna quis ornare dapibus. Nulla nec congue neque.
+WIP
 
 # <a id="0002">0002</a>: Card connected to multiple accounts
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus auctor scelerisque. Duis a libero in mauris semper ornare. Aliquam ac ex gravida libero pulvinar pretium sed id augue. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque sit amet velit et leo condimentum ullamcorper id pulvinar velit. Morbi nisi elit, mattis quis mi eu, pellentesque iaculis est. Maecenas in dui condimentum, euismod risus a, accumsan diam. Phasellus rutrum nunc dui, pellentesque laoreet eros tristique tempor. Ut eget est commodo, interdum turpis nec, sollicitudin ipsum. Aenean nibh est, feugiat quis dictum consequat, fringilla quis enim.
+WIP
 
-Mauris vitae purus leo. Phasellus lacinia arcu at eros elementum, in tempor metus venenatis. Suspendisse ut tempus diam. Nulla vel velit et ante pellentesque commodo eget vel ante. Morbi tincidunt pretium diam et sagittis. Donec quis lectus eget nibh maximus vestibulum sit amet id odio. Fusce vitae sodales mauris, sit amet hendrerit risus. Nam consectetur, arcu vel aliquet fringilla, odio magna volutpat ex, et malesuada eros sem ut arcu. Sed tincidunt condimentum neque, vitae varius diam luctus eget. Curabitur at suscipit nisl, at rutrum nisi. In fringilla eget orci eu egestas. Etiam a nibh convallis, ullamcorper nunc at, bibendum odio. Maecenas pulvinar massa eget ligula imperdiet rhoncus.
+# <a id="0003">0003</a>: Card different name
+WIP
 
-Sed sit amet fringilla velit, vitae facilisis elit. Aenean ac nulla consequat, tincidunt metus in, vulputate orci. Sed pretium tortor sed ipsum ultricies bibendum. Nam rutrum, erat ac maximus consequat, dui tellus auctor tortor, et scelerisque risus urna vitae felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus arcu ipsum, lobortis ac sagittis nec, efficitur a tellus. Morbi non elit massa. Cras lacinia suscipit est, et euismod eros. Maecenas tristique urna quis ornare dapibus. Nulla nec congue neque.
+# <a id="0004">0004</a>: Google Groups: Two members have the same email
+WIP
 
-# <a id="0003">0003</a>: Incorrect name
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In cursus auctor scelerisque. Duis a libero in mauris semper ornare. Aliquam ac ex gravida libero pulvinar pretium sed id augue. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque sit amet velit et leo condimentum ullamcorper id pulvinar velit. Morbi nisi elit, mattis quis mi eu, pellentesque iaculis est. Maecenas in dui condimentum, euismod risus a, accumsan diam. Phasellus rutrum nunc dui, pellentesque laoreet eros tristique tempor. Ut eget est commodo, interdum turpis nec, sollicitudin ipsum. Aenean nibh est, feugiat quis dictum consequat, fringilla quis enim.
+# <a id="0005">0005</a>: Google Groups: No member found for email
+WIP
 
-Mauris vitae purus leo. Phasellus lacinia arcu at eros elementum, in tempor metus venenatis. Suspendisse ut tempus diam. Nulla vel velit et ante pellentesque commodo eget vel ante. Morbi tincidunt pretium diam et sagittis. Donec quis lectus eget nibh maximus vestibulum sit amet id odio. Fusce vitae sodales mauris, sit amet hendrerit risus. Nam consectetur, arcu vel aliquet fringilla, odio magna volutpat ex, et malesuada eros sem ut arcu. Sed tincidunt condimentum neque, vitae varius diam luctus eget. Curabitur at suscipit nisl, at rutrum nisi. In fringilla eget orci eu egestas. Etiam a nibh convallis, ullamcorper nunc at, bibendum odio. Maecenas pulvinar massa eget ligula imperdiet rhoncus.
+# <a id="0006">0006</a>: Google Groups: Not active member found in groups
+WIP
 
-Sed sit amet fringilla velit, vitae facilisis elit. Aenean ac nulla consequat, tincidunt metus in, vulputate orci. Sed pretium tortor sed ipsum ultricies bibendum. Nam rutrum, erat ac maximus consequat, dui tellus auctor tortor, et scelerisque risus urna vitae felis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus arcu ipsum, lobortis ac sagittis nec, efficitur a tellus. Morbi non elit massa. Cras lacinia suscipit est, et euismod eros. Maecenas tristique urna quis ornare dapibus. Nulla nec congue neque.
+# <a id="0007">0007</a>: Google Groups: Active member not found in groups
+WIP
