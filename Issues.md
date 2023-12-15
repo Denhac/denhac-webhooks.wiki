@@ -36,10 +36,10 @@ I'm not 100% sure what causes this one, I think it's probably an error in the lo
 
 A customer has a primary email and a list of secondary emails as part of their user metadata. The reason for this is that the primary one exists so our system can send them update on things related to their account. However, sometimes people have their personal email or a denhac email address. It can be helpful to have their personal email address for most account things, but also have their denhac email on some mailing list. Hence, allowing user to have more than one email. Only the primary email is editable by the user.
 
-# <a id="101">101</a>: Google Groups: Two members, same email
+## <a id="101">101</a>: Google Groups: Two members, same email
 This really shouldn't happen, but it technically can so I included it as an issue type. This is fixable in the CLI, but really the email in question can only belong to one person so remove it for whomever it doesn't belong to.
 
-# <a id="102">102</a>: Google Groups: No member found for email
+## <a id="102">102</a>: Google Groups: No member found for email
 This issue is relatively common. When a member changes their email, we don't automatically update the google groups. This avoids a potential attack vector where they update their email to one belonging to someone else who has say board email access, and then changes it back to one they own. We don't have protection against that attack vector for someone changing their primary email to another's secondary email, so we have to manually handle group updates when email changes occur.
 
 You have three options, two of them presented by the CLI tool
@@ -47,8 +47,8 @@ You have three options, two of them presented by the CLI tool
 - Assign email to member (if you know who that email belongs to, you can update it)
 - You can manually update the Google group to have their new primary email be the one inside the google groups.
 
-# <a id="103">103</a>: Google Groups: Not active member found in groups
+## <a id="103">103</a>: Google Groups: Not active member found in groups
 This one is pretty simple, someone who is not an active member has their email inside a google group. This should have been handled automatically, but sometimes it doesn't work.
 
-# <a id="104">104</a>: Google Groups: Active member not found in groups
+## <a id="104">104</a>: Google Groups: Active member not found in groups
 This is the opposite of the previous issue, someone who SHOULD have access to certain email lists does not.
