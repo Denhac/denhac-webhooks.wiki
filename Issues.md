@@ -52,3 +52,13 @@ This one is pretty simple, someone who is not an active member has their email i
 
 ## <a id="104">104</a>: Google Groups: Active member not found in groups
 This is the opposite of the previous issue, someone who SHOULD have access to certain email lists does not.
+
+# Internal Consistency
+
+These issues are all sorts of fun, but essentially represent that something is different between what an external system thinks the state of the world should be and what the webhooks server thinks the state of the world should be.
+
+## <a id="201">201</a>: Internal Consistency: Remote is member but local is not
+When we fetch issue data, we pull data based on subscriptions and user memberships. The user membership being active determines if a customer is a member, but we boil that down to a single column to use more easily in our system. These two pieces of data do not match. Usually it's because of issue 212-214 that relate to a user membership not being up to date.
+
+## <a id="202">202</a>: Internal Consistency: Cannot find customer
+Our local database has a customers table and we're missing this one that's on the remote side, but not here locally.
