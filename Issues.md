@@ -3,7 +3,7 @@ Sometimes there's an issue. We'd like to fix it. Here's the WIP page on that. Ea
 # Access Card
 
 ## <a id="1">1</a>: Access Cards: Active card multiple accounts
-This can happen if a card gets re-purposed but not removed from the original account. WinDSX will only let the latest update for a particular card pass through, meaning that whomever had it issued to them lest has it under their name in WinDSX. To resolve:
+This can happen if a card gets re-purposed but not removed from the original account. WinDSX will only let the latest update for a particular card pass through, meaning that whomever had it issued to them last has it under their name in WinDSX. To resolve:
 
 - See if one of the members is not a member. If so, this card was probably recycled and can be removed from the inactive member's account.
 - If they are both a member, you will need to determine who the actual card holder is. If someone has two cards on their account and especially if they are the earlier user, they likely were given that access card but whoever gave them the new card only added it to the list instead of removing their original card.
